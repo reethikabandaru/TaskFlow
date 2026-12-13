@@ -155,6 +155,11 @@ CodeZero helped me understand the project structure, identify possible improveme
 - Never upload database credentials or private information to GitHub.
 
 ## Future Improvements
+- Add automated frontend and backend tests.
+- Implement stronger backend validation.
+- Add pagination for larger task lists.
+- Improve API security and authentication.
+- Configure environment-based API URLs.
 
 ## Application Screenshot
 
