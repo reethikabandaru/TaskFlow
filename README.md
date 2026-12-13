@@ -156,8 +156,13 @@ CodeZero helped me understand the project structure, identify possible improveme
 
 ## Future Improvements
 
-- Add automated frontend and backend tests.
-- Implement stronger backend validation.
-- Add pagination for larger task lists.
-- Improve API security and authentication.
-- Configure environment-based API URLs.
+## Application Screenshot
+
+![TaskFlow Dashboard](Taskflow%20project%20picture.png)
+
+## Known Limitations
+
+- Automated frontend and backend tests have not yet been implemented.
+- User authentication is not currently included.
+- The application currently runs locally and does not have a hosted live demo.
+- Additional backend validation and security improvements are planned.
